@@ -1,10 +1,10 @@
-"""One egg, upgraded into a proper breakfast."""
+"""One egg, upgraded into a cafe breakfast."""
 
 import os
 
 LINE = (
-    "Fry the egg in chilli-crisp butter, slide it onto garlic toast, "
-    "and finish with lemon — the runny yolk does the sauce work."
+    "Soft-scramble the egg in brown butter, pile it on sourdough, "
+    "shower with chives and hot honey - cafe breakfast, one egg, five minutes."
 )
 
 
@@ -14,7 +14,7 @@ def main() -> None:
         os.makedirs(folder, exist_ok=True)
         with open(os.path.join(folder, "entry.txt"), "w", encoding="utf-8") as fh:
             fh.write(LINE + "\n")
-    print(LINE)  # yolk stays runny
+    print(LINE)  # hot honey finishes it
 
 
 if __name__ == "__main__":
